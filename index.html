@@ -338,8 +338,20 @@
 
 <section id="live" class="rv">
   <h2>Live Demos</h2>
-  <p class="sub">Real-time data apps you can open right now — no login, no API key, running entirely in the browser on live public feeds.</p>
+  <p class="sub">Real-time data apps you can open right now — no login, no API key, running on live public feeds or, where the real data is private, on generated data.</p>
   <div class="grid2">
+    <div class="card" style="grid-column:1/-1">
+      <h3><a href="https://jarvisss007.github.io/dispatch-desk/">Dispatch Desk ↗</a></h3>
+      <div class="meta">Python · openpyxl · SciPy Hungarian matching · read-only shadow mode · fictional carrier</div>
+      <p>A dispatch assistant built inside a working trucking office and rebuilt here on generated data. It reads the
+      office&rsquo;s Excel board, truck GPS and the dispatch inbox as they already were, then publishes a numbered day plan:
+      loads that will miss their time, trucks running up detention, customers short of trailers, out-of-town loads with no
+      driver, and a backhaul for every truck going out, matched across the whole fleet at once. It never writes the board,
+      sends a message or books a load; it logs the first suggestion for each load and scores it against what the dispatchers
+      actually did. A GPS fix older than 20 minutes is shown, never judged.</p>
+      <img src="dispatch_desk_front.png" alt="Dispatch Desk front page for the fictional carrier: counts of open loads, late and tight loads, detention running, and trailers at each customer" style="width:100%;margin-top:12px">
+      <div class="badges"><span class="plink"><a href="https://jarvisss007.github.io/dispatch-desk/">live demo ↗</a> &middot; <a href="https://github.com/jarvisss007/dispatch-desk">code &amp; tests</a> &middot; 33 tests &middot; rebuilt every weekday</span></div>
+    </div>
     <div class="card">
       <h3><a href="https://jarvisss007.github.io/crypto-microstructure/forecast.html">Crypto Self-Learning Forecaster ↗</a></h3>
       <div class="meta">Coinbase WebSocket · online learning · localStorage</div>
