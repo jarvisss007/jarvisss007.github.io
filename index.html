@@ -4,8 +4,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anupam Patil — AI Engineering & Quantitative Finance Research</title>
-<meta name="description" content="AI engineer and quantitative finance researcher. Three working papers, an autonomous self-scoring research desk, an interactive hidden-Markov regime explorer, and a track record of honest evaluation.">
+<title>Anupam Patil — AI Engineer &amp; Forward Deployed Engineer</title>
+<meta name="description" content="AI engineer and forward deployed engineer. Automation engineering inside a freight carrier, a pre-registered retrieval benchmark over 10-K filings, a read-only dispatch assistant with a live demo, tested checks around LLM agents, and three reproducible working papers in quantitative finance.">
 <style>
   :root{
     --bg:#0d1117; --panel:#161b22; --line:#21262d; --text:#e6edf3;
@@ -108,13 +108,14 @@
 
 <nav><div class="wrap">
   <a class="brand" href="#top">AP</a>
-  <a href="#research">Papers</a><a href="#firm">The Firm</a>
+  <a href="#experience">Experience</a>
+  <a href="#ai">AI Engineering</a>
+  <a href="#live">Live Demos</a>
+  <a href="#research">Papers</a>
   <a href="#explorer">Regime Explorer</a>
   <a href="#game">🎮 The Game</a>
-  <a href="#live">Live Demos</a>
-  <a href="#desk">AI Research Desk</a>
+  <a href="#firm">Paper-Trading Lab</a>
   <a href="#question">Research Question</a>
-  <a href="#experience">Experience</a>
   <a href="#projects">Projects</a>
   <a href="#publications">Publications</a>
   <a href="#education">Education</a>
@@ -127,29 +128,226 @@
   <canvas id="mc"></canvas>
   <span class="mcnote">live: regime-switching Monte Carlo, parameters from my fitted HMM</span>
   <h1>Anupam Prabhugouda Patil</h1>
-  <p class="tagline">AI engineer &amp; quantitative finance researcher. I build agent systems that run
-  research autonomously — and test whether popular quant ideas survive <b>honest out-of-sample
-  evaluation</b>, publishing the code either way.</p>
-  <p class="headline">Automation engineering @ GRD Trucking · MS Finance, UC Riverside · 3 working papers ·
-  open to forward-deployed / AI engineer &amp; quantitative research roles — global</p>
+  <p class="tagline">AI engineer and forward deployed engineer. I build AI and automation software
+  inside a working business, then <b>measure whether it works</b> before anyone relies on it.</p>
+  <p class="headline">Automation engineering @ GRD Trucking · Master of Finance, UC Riverside ·
+  open to forward deployed engineer / AI engineer roles, also finance &amp; risk analytics — global</p>
   <div class="links">
     <a href="https://github.com/jarvisss007">GitHub</a>
     <a href="https://www.linkedin.com/in/anupam-p-patil">LinkedIn</a>
     <a href="mailto:apati077@ucr.edu">apati077@ucr.edu</a>
   </div>
   <div class="stats" id="stats">
-    <div class="stat"><div class="n" data-n="3">0</div><div class="l">working papers</div></div>
-    <div class="stat"><div class="n" data-n="60">0</div><div class="l">CI-verified tests</div></div>
-    <div class="stat"><div class="n" data-n="45">0</div><div class="l">autonomous agents on schedule</div></div>
-    <div class="stat"><div class="n" data-n="112">0</div><div class="l">machine checks auditing the desk</div></div>
-    <div class="stat"><div class="n" data-n="1749">0</div><div class="l">forecasts scored on their dates</div></div>
-    <div class="stat"><div class="n" data-n="40">0</div><div class="l">years of market data</div></div>
+    <div class="stat"><div class="n" data-n="297">0</div><div class="l">tests run in CI across 9 public repos</div></div>
+    <div class="stat"><div class="n" data-n="147">0</div><div class="l">retrieval questions over 44 10-K filings, holdout scored once</div></div>
+    <div class="stat"><div class="n" data-n="5">0</div><div class="l">live demos, no login</div></div>
+    <div class="stat"><div class="n" data-n="3">0</div><div class="l">working papers, reproducible</div></div>
   </div>
-  <div style="color:var(--muted);font:12px/1.5 var(--mono);margin-top:8px">counters recomputed from the repositories · as of 2026-08-31</div>
+  <div style="color:var(--muted);font:12px/1.5 var(--mono);margin-top:8px">counted from the public repositories · as of 2026-12-29</div>
 </header>
 
+<section id="experience" class="rv">
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Automation Engineer / Analyst — GRD Trucking</h3>
+    <div class="meta">Jul 2026 – present · drayage logistics</div>
+    <ul class="b">
+      <li>Forward deployed in practice: requirements come from dispatchers mid-shift, and the software
+      has to survive contact with real operations the same week.</li>
+      <li>Designing and building the company&rsquo;s dispatch and billing automation: document ingestion,
+      order entry, rating and invoicing pipelines replacing manual spreadsheet workflows.</li>
+      <li>LLM-assisted document processing for freight paperwork (rate confirmations, PODs, invoices),
+      with human-review checkpoints where accuracy is contractual.</li>
+      <li>The dispatch assistant I built there is public as a runnable demo on fictional data:
+      <a href="https://jarvisss007.github.io/dispatch-desk/">Dispatch Desk ↗</a> ·
+      <a href="https://github.com/jarvisss007/dispatch-desk">code &amp; tests</a>.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Financial Analyst — Friendly Franchisees LLC</h3>
+    <div class="meta">Dec 2024 – Jan 2026 · La Palma, CA · $100M+ multi-unit QSR portfolio</div>
+    <ul class="b">
+      <li>Prepared monthly FP&amp;A reporting across 60 operating units — revenue trends, cost structure, operating-margin performance.</li>
+      <li>Prepared monthly and quarterly reporting packages: variance analysis, KPI dashboards, executive summaries for senior leadership.</li>
+      <li>Developed forecasting and budgeting models incorporating operational metrics, improving planning accuracy.</li>
+      <li>Supported lender reporting, covenant-compliance monitoring, and DSCR analysis for refinancing and acquisition transactions.</li>
+      <li>Contributed to a 12% EBITDA improvement through cost tracking, labor-efficiency analysis, and benchmarking.</li>
+    </ul>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Real Estate Analyst Intern — Silverstar Real Estate</h3>
+      <div class="meta">Jul – Sep 2024 · La Palma, CA</div>
+      <ul class="b">
+        <li>Built DCF and scenario models for acquisitions across a $30M+ portfolio.</li>
+        <li>Sensitivity and downside-risk analysis under changing market conditions.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Portfolio Manager — Hylander Student Investment Fund</h3>
+      <div class="meta">Sep – Dec 2024 · UC Riverside · ~$275K AUM</div>
+      <ul class="b">
+        <li>Co-managed the fund to a 16.8% FY return; directly managed a $28.5K industrial-sector allocation.</li>
+        <li>Pitched Howmet Aerospace (HWM): +33%, the fund&rsquo;s best performer.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Chief Financial Officer — International Collegiate Business Strategy Competition</h3>
+    <div class="meta">Dec 2023 – Apr 2024 · UCR team</div>
+    <p>Led financial strategy; placed <b>1st in the presentation category</b>.</p>
+  </div>
+</section>
+
+<section id="ai" class="rv">
+  <h2>AI Engineering</h2>
+  <p class="sub">Public, runnable versions of the work. Each one has tests, a stated result, and its limits
+  written down next to it. The rule I build to: the model proposes, something deterministic decides, and a
+  claim is scored against a baseline before anyone acts on it.</p>
+  <div class="grid2">
+    <div class="card" style="grid-column:1/-1">
+      <h3>Which retriever should ship? A pre-registered retrieval benchmark <a href="https://github.com/jarvisss007/retrieval-eval-lab">&rarr; retrieval-eval-lab</a></h3>
+      <div class="meta">44 public 10-K filings · 147 questions with verbatim gold spans · BM25, dense, hybrid, hybrid + cross-encoder reranker · all local, no paid API</div>
+      <p>A team building search over financial filings has to pick a retriever, and the usual way to pick
+      is to tune on the same questions it then reports. Here the four hypotheses, the metric and the split were
+      written into a pre-registration first. The holdout&rsquo;s SHA-256 was committed before any scored run,
+      and the runner refuses to score it a second time.</p>
+      <div class="finding"><b>Result:</b> hybrid (BM25 + dense, fused) beat BM25 by +0.090 and dense by +0.073
+      nDCG@10 on the holdout, at about 70 ms a query on a laptop CPU, so hybrid is the one to ship. The
+      reranker looked like the big win on the development split (+0.192) and shrank to +0.029 on the holdout,
+      with an interval spanning zero, at about 30 times the latency: <b>not supported</b>. Tuned on dev and
+      reported on dev, this card would claim a reranker win that is not real.</div>
+      <p class="note">Limits, stated in the repo: 73 holdout questions is a small sample, I wrote the questions
+      (LLM-assisted, every gold quote machine-verified), the corpus has no tables, and this measures retrieval
+      only, not answer quality.</p>
+      <div class="badges">
+        <img src="https://github.com/jarvisss007/retrieval-eval-lab/actions/workflows/ci.yml/badge.svg" alt="CI status">
+        <span class="plink"><a href="https://github.com/jarvisss007/retrieval-eval-lab">code &amp; results &#8599;</a> &middot; <a href="https://github.com/jarvisss007/retrieval-eval-lab/blob/main/PREREGISTRATION.md">the pre-registration</a> &middot; 18 tests</span>
+      </div>
+    </div>
+    <div class="card" style="grid-column:1/-1">
+      <h3>Dispatch Desk: a read-only dispatch assistant <a href="https://jarvisss007.github.io/dispatch-desk/">&rarr; live demo</a></h3>
+      <div class="meta">Python · openpyxl · SciPy Hungarian matching · read-only shadow mode · fictional carrier</div>
+      <p>A dispatch assistant built inside a working trucking office and rebuilt here on generated data. It reads the
+      office&rsquo;s Excel board, truck GPS and the dispatch inbox as they already were, then publishes a numbered day plan:
+      loads that will miss their time, trucks running up detention, customers short of trailers, out-of-town loads with no
+      driver, and a backhaul for every truck going out, matched across the whole fleet at once. It never writes the board,
+      sends a message or books a load; it logs the first suggestion for each load and scores it against what the dispatchers
+      actually did. A GPS fix older than 20 minutes is shown, never judged.</p>
+      <img src="dispatch_desk_front.png" alt="Dispatch Desk front page for the fictional carrier: counts of open loads, late and tight loads, detention running, and trailers at each customer" style="width:100%;margin-top:12px">
+      <div class="badges"><span class="plink"><a href="https://jarvisss007.github.io/dispatch-desk/">live demo ↗</a> &middot; <a href="https://github.com/jarvisss007/dispatch-desk">code &amp; tests</a> &middot; 33 tests &middot; rebuilt every weekday</span></div>
+    </div>
+    <div class="card" style="grid-column:1/-1">
+      <h3>Deterministic guardrails for LLM agents <a href="https://github.com/jarvisss007/agent-verification-lab">&rarr; the lab</a></h3>
+      <p>The rule: the model proposes, and something else decides
+      whether the proposal executes. I pulled that discipline out of my production system into four
+      small, independently tested primitives &mdash; a finite-state guard, an idempotent executor, a
+      default-deny policy gate, and a hash-chained event log that survives a crash by replay. Each ships
+      with tests proving exactly one guarantee: an undeclared transition cannot fire, a retried action
+      runs its side effect exactly once, anything not allow-listed is blocked, and a tampered log entry
+      breaks the chain. The demo routes a toy broker-email triage through all four, kills the process
+      mid-run, and rebuilds the final state from the log alone. The adversarial scenario suite also found
+      three open defects in my own code; they are listed in the README and kept as strict expected failures,
+      so CI goes red if one changes.</p>
+      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/agent-verification-lab">code &amp; tests &#8599;</a> &middot; 133 tests (27 unit, 102 adversarial scenarios, 4 property-based) &middot; Python 3.11&ndash;3.13</span></div>
+    </div>
+    <div class="card" style="grid-column:1/-1">
+      <h3>Case study: agents that couldn&rsquo;t grade their own homework <a href="https://github.com/jarvisss007/signal-audit">&rarr; signal-audit</a></h3>
+      <p>The same discipline, run end to end on a real question: does a trading indicator&rsquo;s top-grade
+      signal actually work? An orchestrating agent did the research under a written pre-registration; a
+      second, read-only reviewer agent existed only to find what the first one got wrong. It found it
+      before the holdout was touched: the first yardstick, run on <i>shuffled</i> prices where nothing can
+      be found, still &ldquo;found&rdquo; +1.45%. The promising result had come from the measuring stick,
+      not the indicator. The fix was frozen into code as a placebo gate (a biased run voids itself), five
+      files were hash-frozen, the test was counted in an append-only trial ledger before it ran, and it
+      was scored once on 408 fresh stocks: +0.29% [&minus;0.72, +1.15], <b>not supported</b>. The line was
+      closed exactly as the pre-registration said it would be.</p>
+      <img src="signal_audit_four_ways.svg" alt="The same question measured four ways: first method +1.88%, first method on shuffled prices +1.45%, fixed method +0.73%, fixed method on 408 fresh stocks +0.29% with an interval spanning zero" style="width:100%;margin-top:12px">
+      <p class="note">Swap &ldquo;indicator&rdquo; for a model, a pricing rule or a dispatch policy and the loop is
+      the same: any agent that makes a claim from data needs a yardstick that can&rsquo;t flatter it. The
+      repo ships that loop as a toolkit for any OHLCV + signal CSV, checked on synthetic worlds where the
+      truth is known: with no edge planted, the biased yardstick cried &ldquo;supported&rdquo; in 9 of 25
+      worlds, the corrected one in 0 of 25, and it still found a planted edge in 24 of 25.</p>
+      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/signal-audit">code &amp; tests &#8599;</a> &middot; <a href="https://github.com/jarvisss007/signal-audit/blob/main/docs/reviewer_report.md">the reviewer&rsquo;s report</a> &middot; <a href="https://signal-audit.onrender.com">hosted MCP server &#8599;</a> (free tier: the first request can take a minute) &middot; 27 tests &middot; 11 scripted shortcuts refused</span></div>
+    </div>
+    <div class="card" style="grid-column:1/-1">
+      <h3>Case study: a risk rule enforced in code, not in the prompt <a href="https://github.com/jarvisss007/risk-gate">&rarr; risk-gate</a></h3>
+      <p>After the worst day of a paper-trading account run by AI agents, no real money (&minus;4.6% on a day the S&amp;P 500
+      fell 1.2%), the operator asked for a &minus;3% stop, for the agents to short when the market falls, and
+      to &ldquo;make it positive&rdquo;. The data said no: on SPY 1993&ndash;2026 a 3% trailing stop turns
+      10.8% a year into 3.4% and still falls 35% at worst, and SPY explained only 3.4% of the account&rsquo;s
+      daily swings, so no market hedge would have helped. The re-entry rule, not the threshold, decides a
+      stop: re-entering on the first close above the 200-day average keeps the return and halves the worst
+      fall. A read-only reviewer agent then <b>passed one rule and blocked three</b>, in writing, and the
+      owner made the remaining sizing call himself. What shipped is one halt file every agent
+      must read before it writes a new entry: an unreadable file refuses, a refused entry is recorded and later
+      scored, keys set and clear only by rules written in advance, and nothing is ever sold to fix a number.
+      The same night the reviewer caught a measurement artefact (options at full delta notional read
+      exposure as 211% of equity; capped at max loss, 113%) and the fix went through the same gate.</p>
+      <img src="risk_gate_stop_grid.png" alt="SPY 1993-2026: trailing stops from 5% to 25% under four re-entry rules, plotted as annual return against worst fall; re-entering above the 200-day average at 8-12% sits closest to buy-and-hold return with roughly half its worst fall" style="width:100%;margin-top:12px">
+      <p class="note">Swap the trading agents for a dispatch agent or a pricing agent and the layer is
+      the same: agents don&rsquo;t get a prompt saying &ldquo;be careful&rdquo;, they get a file they cannot
+      route around. The repo ships the gate as a small generic package with synthetic data and a
+      walkthrough in which three bypass attempts are refused.</p>
+      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/risk-gate">code &amp; tests &#8599;</a> &middot; <a href="https://github.com/jarvisss007/risk-gate/blob/main/docs/reviewer_verdicts.md">the reviewer&rsquo;s verdicts</a> &middot; 17 tests &middot; three bypasses refused</span></div>
+    </div>
+    <div class="card">
+      <h3>Case study: one wrong price <a href="qbts-case-study.html">→ read it</a></h3>
+      <p>My paper-trading book recorded QBTS at a price it hadn&rsquo;t traded at for weeks — every one of ~50
+      automated checks was green. The write-up covers the diagnosis (a stale feed fossilizing into a
+      permanent record), the correction that violated my own audit rule, and the structural fixes,
+      each proven by breaking it first. The most FDE-shaped thing I&rsquo;ve written.</p>
+      <div class="badges"><span class="plink"><a href="qbts-case-study.html">full case study →</a></span></div>
+    </div>
+    <div class="card">
+      <h3>Numbers in code, the LLM writes prose only <a href="https://github.com/jarvisss007/scheme-dpr">&rarr; scheme-dpr</a></h3>
+      <p>Turns a small-business idea in Karnataka, India into a government-scheme eligibility check, a 5-year
+      financial model with live formulas and a bank-ready project report. Scheme rules live in versioned YAML
+      with a source for each; the workbook is recalculated headless and checked cell by cell against an
+      independent Python model; Claude drafts the narrative and nothing else. On its first real case it
+      reproduced a hand-built spreadsheet, then showed Year-1 cash going negative from month 2 to month 8,
+      which the annual view hid.</p>
+      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/scheme-dpr">code &amp; tests &#8599;</a> &middot; 118 tests</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="live" class="rv">
+  <h2>Live Demos</h2>
+  <p class="sub">Apps you can open right now — no login, no API key, running on live public feeds or, where the real data is private, on generated data.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Also live, described above</h3>
+      <div class="meta">fictional carrier · hosted MCP server</div>
+      <p><a href="https://jarvisss007.github.io/dispatch-desk/">Dispatch Desk ↗</a> runs on a fictional carrier
+      and is rebuilt every weekday. The <a href="https://signal-audit.onrender.com">signal-audit server ↗</a>
+      accepts any MCP client over HTTP and refuses the shortcuts; it sits on a free tier, so the first request
+      can take a minute.</p>
+      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/dispatch-desk">dispatch-desk</a> · <a href="https://github.com/jarvisss007/signal-audit">signal-audit</a></span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://jarvisss007.github.io/crypto-microstructure/forecast.html">Crypto Self-Learning Forecaster ↗</a></h3>
+      <div class="meta">Coinbase WebSocket · online learning · localStorage</div>
+      <p>A 15-minute price forecast that makes a point prediction every minute, scores itself against a random-walk baseline 15 minutes later, and adapts by gradient descent. Features include live order-flow and book imbalance. It tends to learn there is no edge, and shows you the scoreboard. The always-on version agreed: 147,819 scored direction forecasts, no skill against the base rate, retired in October 2026 with the result published in the repo.</p>
+      <div class="badges"><span class="plink"><a href="https://jarvisss007.github.io/crypto-microstructure/">microstructure lab ↗</a> · <a href="https://github.com/jarvisss007/crypto-microstructure">repo</a></span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://jarvisss007.github.io/insider-radar/">Insider Radar ↗</a></h3>
+      <div class="meta">SEC EDGAR · Form 4 · cluster detection</div>
+      <p>A live feed of corporate insider open-market purchases — the rare event of an executive spending their own cash on their own stock — with detection of buy clusters (≥2 insiders, same stock, 14 days), the variant of the signal with the strongest academic support. Sales are deliberately ignored as noise. This feed&rsquo;s own audit did not replicate the published finding: no edge shown, and the repo says so first.</p>
+      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/insider-radar">repo</a></span></div>
+    </div>
+    <div class="card">
+      <h3><a href="https://jarvisss007.github.io/live-events-tracker/">Live Events Tracker ↗</a></h3>
+      <div class="meta">USGS · ISS · ADS-B · Leaflet</div>
+      <p>A world map of live earthquakes, the ISS, and aircraft — plus a self-learning seismic module that fits the Gutenberg–Richter b-value (~1.0) live and rate-forecasts against a naive baseline. The instructive contrast: self-learning genuinely beats the baseline here (stationary seismic rates), where it can't for crypto prices.</p>
+      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/live-events-tracker">repo</a></span></div>
+    </div>
+  </div>
+</section>
+
 <section id="research" class="rv">
-  <h2>Working Papers</h2>
+  <h2>Research: Working Papers</h2>
   <p class="sub">My research agenda is the honest out-of-sample evaluation of quantitative finance
   claims: the field produces models faster than it validates them, and the backtest-overfitting
   literature shows why most published edges are artifacts. I build the evaluation machinery —
@@ -228,65 +426,13 @@
     continuous-integration test suite re-verifies the papers&rsquo; anchor results on every commit —
     the green badges above are live. Results that cannot be re-derived are claims, not findings.</p>
   </div>
-</section>
 
-<section id="firm" class="rv">
-  <h2>The Governed Desk — Leo&rsquo;s Trading Firm</h2>
-  <p style="max-width:70ch;color:var(--muted)">Forty-five agents collect, forecast, trade on
-  paper, and — the part that matters — <b style="color:var(--text)">argue with themselves on a
-  fixed schedule</b>. Every number passes a deflation gate before it may be published; a daily
-  council interviews every lab; a resolver closes an issue only when a machine test proves it;
-  and a shared brain of paid-for mechanisms is read by every agent before it acts. The
-  product so far is honest: <b style="color:var(--text)">zero strategies have cleared the
-  gate</b> — and the machinery that keeps producing that answer is the portfolio.</p>
-
-  <figure style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;overflow-x:auto;margin:18px 0">
-  <svg viewBox="0 0 960 300" role="img" style="min-width:640px;width:100%;height:auto;color:var(--muted)"
-       aria-label="Signal path of the firm: always-on collectors feed thirteen labs; every claim passes the deflation gate; the council, resolver, coach and evolution loop feed a shared brain that every agent reads before acting.">
-    <defs><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
-    <marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a227"/></marker></defs>
-    <g font-family="var(--mono)" font-size="11">
-      <rect x="10" y="20" width="180" height="52" rx="8" fill="none" stroke="currentColor"/>
-      <text x="24" y="42" fill="currentColor" font-weight="600">COLLECTORS</text>
-      <text x="24" y="60" fill="currentColor" opacity=".8">chains · flow · filings · 24/7</text>
-      <rect x="240" y="20" width="180" height="52" rx="8" fill="none" stroke="currentColor"/>
-      <text x="254" y="42" fill="currentColor" font-weight="600">13 LABS</text>
-      <text x="254" y="60" fill="currentColor" opacity=".8">registered hypotheses only</text>
-      <rect x="470" y="12" width="200" height="68" rx="8" fill="none" stroke="#c9a227" stroke-width="1.6"/>
-      <text x="484" y="34" fill="#c9a227" font-weight="700">THE GATE</text>
-      <text x="484" y="51" fill="currentColor" opacity=".9">deflated Sharpe · PBO · day-clustered n</text>
-      <text x="484" y="67" fill="currentColor" opacity=".9">survivorship charged · executable prices</text>
-      <rect x="720" y="20" width="180" height="52" rx="8" fill="none" stroke="currentColor"/>
-      <text x="734" y="42" fill="currentColor" font-weight="600">FORWARD BOOKS</text>
-      <text x="734" y="60" fill="currentColor" opacity=".8">rows = independent days</text>
-      <line x1="190" y1="46" x2="234" y2="46" stroke="currentColor" stroke-width="1.4" marker-end="url(#fa)"/>
-      <line x1="420" y1="46" x2="464" y2="46" stroke="currentColor" stroke-width="1.4" marker-end="url(#fa)"/>
-      <line x1="670" y1="46" x2="714" y2="46" stroke="currentColor" stroke-width="1.4" marker-end="url(#fa)"/>
-      <rect x="240" y="150" width="430" height="58" rx="8" fill="none" stroke="#c9a227" stroke-width="1.6"/>
-      <text x="254" y="172" fill="#c9a227" font-weight="700">THE GOVERNANCE LOOP</text>
-      <text x="254" y="190" fill="currentColor" opacity=".9">daily council interviews every lab · resolver closes only on a passing test</text>
-      <text x="254" y="204" fill="currentColor" opacity=".9">weekly evolution: &le;2 frozen variants, every trial taxed (16 and counting)</text>
-      <path d="M810 72 L810 179 L674 179" fill="none" stroke="#c9a227" stroke-width="1.5" marker-end="url(#fg)"/>
-      <path d="M236 179 L120 179 L120 76" fill="none" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#fg)"/>
-      <text x="130" y="196" fill="#c9a227" font-size="11">lessons feed THE FIRM BRAIN — 8 mechanisms every agent reads before acting</text>
-      <text x="10" y="262" fill="currentColor" opacity=".85">Verdicts the loop has produced: implied &gt; realized in every 0DTE bucket (&minus;$43.10/straddle, t = &minus;2.65) ·</text>
-      <text x="10" y="280" fill="currentColor" opacity=".85">the registered exit finished LAST in all 5 groups (bracket wins) · 3,460-entry intraday grid: every cell negative · 133 of 142 register issues closed by proof</text>
-    </g>
-  </svg>
-  <figcaption style="color:var(--muted);font-size:13px;margin-top:10px">The schematic is the pitch: most stacks collect and display — this one audits itself, counts its own search
-  (a mining ledger taxes every variant ever tried), and publishes the governing number even when it is the unflattering one (0DTE progress reads 22/60 admissible, not the 25/60 row count).</figcaption>
-  </figure>
-
-  <div class="grid3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
-    <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px">
-      <div style="font:600 12px var(--mono);color:var(--accent);letter-spacing:.08em">FORWARD BOOKS A–D</div>
-      <p style="margin:6px 0 0;font-size:13.5px;color:var(--muted)">One entry per session at executable prices, scored at settle (|close&minus;K|, never a mid). Registered <i>expecting to lose</i> against the desk&rsquo;s own measurement — confirming it forward is the result.</p></div>
-    <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px">
-      <div style="font:600 12px var(--mono);color:var(--accent);letter-spacing:.08em">THE FIRM BRAIN</div>
-      <p style="margin:6px 0 0;font-size:13.5px;color:var(--muted)">Cross-lab canon of paid-for mechanisms (&ldquo;a guard that checks the clock has not checked the data&rdquo;). A lesson bought once is never bought twice; a wiring check fails if any agent stops reading it.</p></div>
-    <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px">
-      <div style="font:600 12px var(--mono);color:var(--accent);letter-spacing:.08em">112 MACHINE CHECKS</div>
-      <p style="margin:6px 0 0;font-size:13.5px;color:var(--muted)">Display-matches-source, no weekend check dates, refusals state reasons, empty books must exist. Several were proven by deliberately breaking them first — a test that cannot fail teaches nothing.</p></div>
+  <div class="card">
+    <h3>The library behind the papers <a href="https://github.com/jarvisss007/backtest-overfitting">&rarr; backtest-overfitting</a></h3>
+    <p>Deflated Sharpe Ratio, Probability of Backtest Overfitting (CSCV) and minimum backtest length as a
+    small Python package, on PyPI as <span style="font-family:var(--mono)">pip install backtest-overfitting</span>.
+    The case studies turn it on my own strategies; it marked a parameter sweep from my own options research
+    as overfit (DSR 0.34, PBO 0.60) in seconds, a verdict that had first taken a manual bug-hunt. 29 tests in CI.</p>
   </div>
 </section>
 
@@ -336,103 +482,73 @@
   </div>
 </section>
 
-<section id="live" class="rv">
-  <h2>Live Demos</h2>
-  <p class="sub">Real-time data apps you can open right now — no login, no API key, running on live public feeds or, where the real data is private, on generated data.</p>
-  <div class="grid2">
-    <div class="card" style="grid-column:1/-1">
-      <h3><a href="https://jarvisss007.github.io/dispatch-desk/">Dispatch Desk ↗</a></h3>
-      <div class="meta">Python · openpyxl · SciPy Hungarian matching · read-only shadow mode · fictional carrier</div>
-      <p>A dispatch assistant built inside a working trucking office and rebuilt here on generated data. It reads the
-      office&rsquo;s Excel board, truck GPS and the dispatch inbox as they already were, then publishes a numbered day plan:
-      loads that will miss their time, trucks running up detention, customers short of trailers, out-of-town loads with no
-      driver, and a backhaul for every truck going out, matched across the whole fleet at once. It never writes the board,
-      sends a message or books a load; it logs the first suggestion for each load and scores it against what the dispatchers
-      actually did. A GPS fix older than 20 minutes is shown, never judged.</p>
-      <img src="dispatch_desk_front.png" alt="Dispatch Desk front page for the fictional carrier: counts of open loads, late and tight loads, detention running, and trailers at each customer" style="width:100%;margin-top:12px">
-      <div class="badges"><span class="plink"><a href="https://jarvisss007.github.io/dispatch-desk/">live demo ↗</a> &middot; <a href="https://github.com/jarvisss007/dispatch-desk">code &amp; tests</a> &middot; 33 tests &middot; rebuilt every weekday</span></div>
-    </div>
-    <div class="card">
-      <h3><a href="https://jarvisss007.github.io/crypto-microstructure/forecast.html">Crypto Self-Learning Forecaster ↗</a></h3>
-      <div class="meta">Coinbase WebSocket · online learning · localStorage</div>
-      <p>A 15-minute price forecast that makes a point prediction every minute, scores itself against a random-walk baseline 15 minutes later, and adapts by gradient descent. Features include live order-flow and book imbalance. Honest by design — it tends to learn there is no edge, and shows you the scoreboard proving it.</p>
-      <div class="badges"><span class="plink"><a href="https://jarvisss007.github.io/crypto-microstructure/">microstructure lab ↗</a> · <a href="https://github.com/jarvisss007/crypto-microstructure">repo</a></span></div>
-    </div>
-    <div class="card">
-      <h3><a href="https://jarvisss007.github.io/insider-radar/">Insider Radar ↗</a></h3>
-      <div class="meta">SEC EDGAR · Form 4 · cluster detection</div>
-      <p>A live feed of corporate insider open-market purchases — the rare event of an executive spending their own cash on their own stock — with detection of buy clusters (≥2 insiders, same stock, 14 days), the variant of the signal with the strongest academic support. Sales are deliberately ignored as noise.</p>
-      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/insider-radar">repo</a></span></div>
-    </div>
-    <div class="card">
-      <h3><a href="https://jarvisss007.github.io/live-events-tracker/">Live Events Tracker ↗</a></h3>
-      <div class="meta">USGS · ISS · ADS-B · Leaflet</div>
-      <p>A world map of live earthquakes, the ISS, and aircraft — plus a self-learning seismic module that fits the Gutenberg–Richter b-value (~1.0) live and rate-forecasts against a naive baseline. The instructive contrast: self-learning genuinely beats the baseline here (stationary seismic rates), where it can't for crypto prices.</p>
-      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/live-events-tracker">repo</a></span></div>
-    </div>
-  </div>
-</section>
+<section id="firm" class="rv">
+  <h2>Paper-Trading Research Run by Agents — Leo&rsquo;s Trading Firm</h2>
+  <p style="max-width:70ch;color:var(--muted)">A side project, on paper only: no real money is traded.
+  Scheduled AI agents collect market data, file forecasts and take paper trades, and a second set of
+  checks <b style="color:var(--text)">audits the first on a fixed schedule</b>. Every result passes an
+  overfitting gate before it may be published, an issue is closed only when a machine test proves it,
+  and lessons from past errors are read by every agent before it acts. The result so far is
+  <b style="color:var(--text)">zero strategies cleared the gate</b>. What carries over to engineering
+  work is the checking machinery; the AI engineering projects above came out of it. Diagram and figures
+  as of 2026-08-31.</p>
 
-<section id="desk" class="rv">
-  <h2>An AI-Engineered Research Desk That Runs Itself</h2>
-  <p class="sub">The research above isn&rsquo;t run by hand. I build and operate a fleet of LLM-agent
-  and scheduled-automation systems that collect data, take registered paper trades, mark books against
-  live option chains, score their own forecasts, and audit their own inputs — every day, unattended.
-  This is the engineering I want to do professionally: agents deployed against a real, messy domain,
-  with verification designed in.</p>
-  <div class="grid2">
-    <div class="card" style="grid-column:1/-1">
-      <h3>Deterministic guardrails for LLM agents <a href="https://github.com/jarvisss007/agent-verification-lab">&rarr; the lab</a></h3>
-      <p>The rule underneath everything on this page: the model proposes, and something else decides
-      whether the proposal executes. I pulled that discipline out of my production system into four
-      small, independently tested primitives &mdash; a finite-state guard, an idempotent executor, a
-      default-deny policy gate, and a hash-chained event log that survives a crash by replay. Each ships
-      with tests proving exactly one guarantee: an undeclared transition cannot fire, a retried action
-      runs its side effect exactly once, anything not allow-listed is blocked, and a tampered log entry
-      breaks the chain. The demo routes a toy broker-email triage through all four, kills the process
-      mid-run, and rebuilds the final state from the log alone.</p>
-      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/agent-verification-lab">code &amp; tests &#8599;</a> &middot; 18 tests, green on Python 3.11&ndash;3.13</span></div>
-    </div>
-    <div class="card" style="grid-column:1/-1">
-      <h3>Case study: agents that couldn&rsquo;t grade their own homework <a href="https://github.com/jarvisss007/signal-audit">&rarr; signal-audit</a></h3>
-      <p>The same discipline, run end to end on a real question: does a trading indicator&rsquo;s top-grade
-      signal actually work? An orchestrating agent did the research under a written pre-registration; a
-      second, read-only reviewer agent existed only to find what the first one got wrong. It found it
-      before the holdout was touched: the first yardstick, run on <i>shuffled</i> prices where nothing can
-      be found, still &ldquo;found&rdquo; +1.45%. The promising result had come from the measuring stick,
-      not the indicator. The fix was frozen into code as a placebo gate (a biased run voids itself), five
-      files were hash-frozen, the test was counted in an append-only trial ledger before it ran, and it
-      was scored once on 408 fresh stocks: +0.29% [&minus;0.72, +1.15], <b>not supported</b>. The line was
-      closed exactly as the pre-registration said it would be.</p>
-      <img src="signal_audit_four_ways.svg" alt="The same question measured four ways: first method +1.88%, first method on shuffled prices +1.45%, fixed method +0.73%, fixed method on 408 fresh stocks +0.29% with an interval spanning zero" style="width:100%;margin-top:12px">
-      <p class="note">Swap &ldquo;indicator&rdquo; for a model, a pricing rule or a dispatch policy and the loop is
-      the same: any agent that makes a claim from data needs a yardstick that can&rsquo;t flatter it. The
-      repo ships that loop as a toolkit for any OHLCV + signal CSV, checked on synthetic worlds where the
-      truth is known: with no edge planted, the biased yardstick cried &ldquo;supported&rdquo; in 9 of 25
-      worlds, the corrected one in 0 of 25, and it still found a planted edge in 24 of 25.</p>
-      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/signal-audit">code &amp; tests &#8599;</a> &middot; <a href="https://github.com/jarvisss007/signal-audit/blob/main/docs/reviewer_report.md">the reviewer&rsquo;s report</a> &middot; 10 tests &middot; one-minute synthetic demo</span></div>
-    </div>
-    <div class="card" style="grid-column:1/-1">
-      <h3>Case study: a risk layer the agents can&rsquo;t talk their way around <a href="https://github.com/jarvisss007/risk-gate">&rarr; risk-gate</a></h3>
-      <p>After the worst day of a paper-only research estate run by agents (&minus;4.6% on a day the S&amp;P 500
-      fell 1.2%), the operator asked for a &minus;3% stop, for the agents to short when the market falls, and
-      to &ldquo;make it positive&rdquo;. The data said no: on SPY 1993&ndash;2026 a 3% trailing stop turns
-      10.8% a year into 3.4% and still falls 35% at worst, and SPY explained only 3.4% of the account&rsquo;s
-      daily swings, so no market hedge would have helped. The re-entry rule, not the threshold, decides a
-      stop: re-entering on the first close above the 200-day average keeps the return and halves the worst
-      fall. A read-only reviewer agent then <b>passed one rule and blocked three</b>, in writing, and the
-      owner made the remaining sizing call himself. What shipped is one halt file every desk&rsquo;s writer
-      must read before a new entry: an unreadable file refuses, a refused entry is recorded and later
-      scored, keys set and clear only by rules written in advance, and nothing is ever sold to fix a number.
-      The same night the reviewer caught a measurement artefact (options at full delta notional read
-      exposure as 211% of equity; capped at max loss, 113%) and the fix went through the same gate.</p>
-      <img src="risk_gate_stop_grid.png" alt="SPY 1993-2026: trailing stops from 5% to 25% under four re-entry rules, plotted as annual return against worst fall; re-entering above the 200-day average at 8-12% sits closest to buy-and-hold return with roughly half its worst fall" style="width:100%;margin-top:12px">
-      <p class="note">Swap &ldquo;trading desk&rdquo; for a dispatch agent or a pricing agent and the layer is
-      the same: agents don&rsquo;t get a prompt saying &ldquo;be careful&rdquo;, they get a file they cannot
-      route around. The repo ships the gate as a small generic package with a synthetic estate and a
-      walkthrough in which three bypass attempts are refused.</p>
-      <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/risk-gate">code &amp; tests &#8599;</a> &middot; <a href="https://github.com/jarvisss007/risk-gate/blob/main/docs/reviewer_verdicts.md">the reviewer&rsquo;s verdicts</a> &middot; 17 tests &middot; three bypasses refused</span></div>
-    </div>
+  <figure style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;overflow-x:auto;margin:18px 0">
+  <svg viewBox="0 0 960 332" role="img" style="min-width:640px;width:100%;height:auto;color:var(--muted)"
+       aria-label="Signal path of the firm: always-on collectors feed thirteen labs; every claim passes the deflation gate; the council, resolver, coach and evolution loop feed a shared brain that every agent reads before acting.">
+    <defs><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker>
+    <marker id="fg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c9a227"/></marker></defs>
+    <g font-family="var(--mono)" font-size="11">
+      <rect x="10" y="20" width="180" height="70" rx="8" fill="none" stroke="currentColor"/>
+      <text x="24" y="42" fill="currentColor" font-weight="600">COLLECTORS</text>
+      <text x="24" y="60" fill="currentColor" opacity=".8">chains · flow · filings</text>
+      <text x="24" y="76" fill="currentColor" opacity=".8">24/7</text>
+      <rect x="240" y="20" width="180" height="70" rx="8" fill="none" stroke="currentColor"/>
+      <text x="254" y="42" fill="currentColor" font-weight="600">13 LABS</text>
+      <text x="254" y="60" fill="currentColor" opacity=".8">registered hypotheses</text>
+      <text x="254" y="76" fill="currentColor" opacity=".8">only</text>
+      <rect x="470" y="8" width="200" height="98" rx="8" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <text x="484" y="30" fill="#c9a227" font-weight="700">THE GATE</text>
+      <text x="484" y="48" fill="currentColor" opacity=".9">deflated Sharpe · PBO</text>
+      <text x="484" y="64" fill="currentColor" opacity=".9">day-clustered n</text>
+      <text x="484" y="80" fill="currentColor" opacity=".9">survivorship charged</text>
+      <text x="484" y="96" fill="currentColor" opacity=".9">executable prices</text>
+      <rect x="720" y="20" width="180" height="70" rx="8" fill="none" stroke="currentColor"/>
+      <text x="734" y="42" fill="currentColor" font-weight="600">FORWARD BOOKS</text>
+      <text x="734" y="60" fill="currentColor" opacity=".8">rows = independent</text>
+      <text x="734" y="76" fill="currentColor" opacity=".8">days</text>
+      <line x1="190" y1="55" x2="234" y2="55" stroke="currentColor" stroke-width="1.4" marker-end="url(#fa)"/>
+      <line x1="420" y1="55" x2="464" y2="55" stroke="currentColor" stroke-width="1.4" marker-end="url(#fa)"/>
+      <line x1="670" y1="55" x2="714" y2="55" stroke="currentColor" stroke-width="1.4" marker-end="url(#fa)"/>
+      <rect x="200" y="160" width="560" height="58" rx="8" fill="none" stroke="#c9a227" stroke-width="1.6"/>
+      <text x="214" y="182" fill="#c9a227" font-weight="700">THE GOVERNANCE LOOP</text>
+      <text x="214" y="200" fill="currentColor" opacity=".9">daily council interviews every lab · resolver closes only on a passing test</text>
+      <text x="214" y="214" fill="currentColor" opacity=".9">weekly evolution: &le;2 frozen variants, every trial taxed (16 and counting)</text>
+      <path d="M810 90 L810 189 L764 189" fill="none" stroke="#c9a227" stroke-width="1.5" marker-end="url(#fg)"/>
+      <path d="M196 189 L100 189 L100 94" fill="none" stroke="#c9a227" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#fg)"/>
+      <text x="110" y="244" fill="#c9a227" font-size="11">lessons feed THE FIRM BRAIN — 8 mechanisms every agent reads before acting</text>
+      <text x="10" y="282" fill="currentColor" opacity=".85">Verdicts the loop has produced: implied &gt; realized in every 0DTE bucket (&minus;$43.10/straddle, t = &minus;2.65) ·</text>
+      <text x="10" y="300" fill="currentColor" opacity=".85">the registered exit finished LAST in all 5 groups (bracket wins) · 3,460-entry intraday grid: every cell negative ·</text>
+      <text x="10" y="318" fill="currentColor" opacity=".85">133 of 142 register issues closed by proof</text>
+    </g>
+  </svg>
+  <figcaption style="color:var(--muted);font-size:13px;margin-top:10px">The schematic is the pitch: most stacks collect and display — this one audits itself, counts its own search
+  (a mining ledger taxes every variant ever tried), and publishes the governing number even when it is the unflattering one (0DTE progress reads 22/60 admissible, not the 25/60 row count).</figcaption>
+  </figure>
+
+  <div class="grid3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px">
+    <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px">
+      <div style="font:600 12px var(--mono);color:var(--accent);letter-spacing:.08em">FORWARD BOOKS A–D</div>
+      <p style="margin:6px 0 0;font-size:13.5px;color:var(--muted)">One entry per session at executable prices, scored at settle (|close&minus;K|, never a mid). Registered <i>expecting to lose</i> against the desk&rsquo;s own measurement — confirming it forward is the result.</p></div>
+    <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px">
+      <div style="font:600 12px var(--mono);color:var(--accent);letter-spacing:.08em">THE FIRM BRAIN</div>
+      <p style="margin:6px 0 0;font-size:13.5px;color:var(--muted)">Cross-lab canon of paid-for mechanisms (&ldquo;a guard that checks the clock has not checked the data&rdquo;). A lesson bought once is never bought twice; a wiring check fails if any agent stops reading it.</p></div>
+    <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px">
+      <div style="font:600 12px var(--mono);color:var(--accent);letter-spacing:.08em">112 MACHINE CHECKS</div>
+      <p style="margin:6px 0 0;font-size:13.5px;color:var(--muted)">Display-matches-source, no weekend check dates, refusals state reasons, empty books must exist. Several were proven by deliberately breaking them first — a test that cannot fail teaches nothing.</p></div>
+  </div>
+
+  <div class="grid2" style="margin-top:18px">
     <div class="card">
       <h3>A pre-registered paper-trading arena</h3>
       <p>Twelve frozen mechanical rules take paper trades daily on a 120-ticker universe. Every rule is
@@ -440,6 +556,14 @@
       and per-rule record are committed to the repo on every run. A weekly sentinel agent diffs the code
       against the registry and flags unregistered strategies as mining violations.</p>
       <div class="badges"><span class="plink"><a href="https://github.com/jarvisss007/strategy-lab/blob/main/REGISTRY.md">registry</a> · <a href="https://github.com/jarvisss007/strategy-lab/blob/main/reports/arena_trades.csv">live blotter</a></span></div>
+    </div>
+    <div class="card">
+      <h3>Self-scoring forecast ledgers</h3>
+      <p>Every research agent must file probabilistic forecasts, which are scored later with Brier
+      decomposition (calibration vs resolution) — agents are graded on calibration, not on being right.
+      The crypto forecaster and seismic module above are public examples: each keeps a scoreboard
+      against a naive baseline and shows it, including when the honest answer is &ldquo;no edge.&rdquo;</p>
+      <div class="badges"><span class="plink"><a href="https://jarvisss007.github.io/crypto-microstructure/forecast.html">crypto ↗</a> · <a href="https://jarvisss007.github.io/live-events-tracker/">seismic ↗</a></span></div>
     </div>
     <div class="card" style="grid-column:1/-1">
       <h3>The forward record, drawn from the committed blotter</h3>
@@ -450,24 +574,8 @@
       convicted. The forward record decides; this is it accruing in public.</p>
     </div>
     <div class="card">
-      <h3>Self-scoring forecast ledgers</h3>
-      <p>Every research agent must file probabilistic forecasts, which are scored later with Brier
-      decomposition (calibration vs resolution) — agents are graded on calibration, not on being right.
-      The crypto forecaster and seismic module below are public examples: each keeps a scoreboard
-      against a naive baseline and shows it, including when the honest answer is &ldquo;no edge.&rdquo;</p>
-      <div class="badges"><span class="plink"><a href="https://jarvisss007.github.io/crypto-microstructure/forecast.html">crypto ↗</a> · <a href="https://jarvisss007.github.io/live-events-tracker/">seismic ↗</a></span></div>
-    </div>
-    <div class="card">
-      <h3>Case study: one wrong price <a href="qbts-case-study.html">→ read it</a></h3>
-      <p>My own book recorded QBTS at a price it hadn&rsquo;t traded at for weeks — every one of ~50
-      automated checks was green. The write-up covers the diagnosis (a stale feed fossilizing into a
-      permanent record), the correction that violated my own audit rule, and the structural fixes,
-      each proven by breaking it first. The most FDE-shaped thing I&rsquo;ve written.</p>
-      <div class="badges"><span class="plink"><a href="qbts-case-study.html">full case study →</a></span></div>
-    </div>
-    <div class="card">
       <h3>Input-integrity tooling</h3>
-      <p>Validated analysis on unvalidated inputs is still wrong — so the desk grew its own guards:
+      <p>Validated analysis on unvalidated inputs is still wrong — so the system grew its own guards:
       recorded entry prices are checked against the tape, every published figure carries a provenance
       stamp naming its inputs, options marks carry a quality flag (stale source, wide book) and untrusted
       marks are shown struck through rather than silently believed.</p>
@@ -498,92 +606,54 @@
   </div>
 </section>
 
-<section id="experience" class="rv">
-  <h2>Experience</h2>
-  <div class="card">
-    <h3>Automation Engineer / Analyst — GRD Trucking</h3>
-    <div class="meta">Jul 2026 – present · drayage logistics</div>
-    <ul class="b">
-      <li>Designing and building the company&rsquo;s dispatch and billing automation: document ingestion,
-      order entry, rating and invoicing pipelines replacing manual spreadsheet workflows.</li>
-      <li>LLM-assisted document processing for the messy reality of freight paperwork — rate
-      confirmations, PODs, invoices — with human-review checkpoints where accuracy is contractual.</li>
-      <li>Forward-deployed in practice: requirements come from dispatchers mid-shift, and the software
-      has to survive contact with real operations the same week.</li>
-    </ul>
-  </div>
-  <div class="card">
-    <h3>Financial Analyst — Friendly Franchisees LLC</h3>
-    <div class="meta">Dec 2024 – Jan 2026 · La Palma, CA · $100M+ multi-unit QSR portfolio</div>
-    <ul class="b">
-      <li>Led monthly FP&amp;A reporting across 60 operating units — revenue trends, cost structure, operating-margin performance.</li>
-      <li>Prepared monthly and quarterly reporting packages: variance analysis, KPI dashboards, executive summaries for senior leadership.</li>
-      <li>Developed forecasting and budgeting models incorporating operational metrics, improving planning accuracy.</li>
-      <li>Supported lender reporting, covenant-compliance monitoring, and DSCR analysis for refinancing and acquisition transactions.</li>
-      <li>Contributed to a 12% EBITDA improvement through cost tracking, labor-efficiency analysis, and benchmarking.</li>
-    </ul>
-  </div>
-  <div class="grid2">
-    <div class="card">
-      <h3>Real Estate Analyst Intern — Silverstar Real Estate</h3>
-      <div class="meta">Jul – Sep 2024 · La Palma, CA</div>
-      <ul class="b">
-        <li>Built DCF and scenario models for acquisitions across a $30M+ portfolio.</li>
-        <li>Sensitivity and downside-risk analysis under changing market conditions.</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Portfolio Manager — Hylander Student Investment Fund</h3>
-      <div class="meta">Sep – Dec 2024 · UC Riverside · ~$275K AUM</div>
-      <ul class="b">
-        <li>Co-managed the fund to a 16.8% FY return; directly managed a $28.5K industrial-sector allocation.</li>
-        <li>Pitched Howmet Aerospace (HWM): +33%, the fund&rsquo;s best performer.</li>
-      </ul>
-    </div>
-  </div>
-  <div class="card">
-    <h3>Chief Financial Officer — International Collegiate Business Strategy Competition</h3>
-    <div class="meta">Dec 2023 – Apr 2024 · UCR team</div>
-    <p>Led financial strategy; placed <b>1st in the presentation category</b>.</p>
-  </div>
-</section>
-
 <section id="projects" class="rv">
   <h2>Projects &amp; Code</h2>
   <p class="sub">Everything public, at <a href="https://github.com/jarvisss007">github.com/jarvisss007</a>.</p>
   <div class="grid3">
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/regime-monte-carlo">regime-monte-carlo</a></h3>
-      <p>From-scratch HMMs (Gaussian &amp; Student-t), GARCH benchmarks, regime-switching Monte Carlo,
-      full tail-risk evaluation toolkit. 20 CI-verified tests. Home of working paper #2.</p></div>
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/dc-ml-trading">dc-ml-trading</a></h3>
-      <p>Directional-change event engine, walk-forward ML backtester, block-bootstrap inference.
-      Home of working paper #1. MIT licensed, citable (CITATION.cff).</p></div>
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/Investment-and-portfolio-project">StockTrak post-mortem</a></h3>
-      <p>Doubled a $1M simulated portfolio in 8 weeks (+109%) — then wrote the CAPM/Carhart regression
-      showing it was beta 7.5, not alpha. Honest evaluation is the brand.</p></div>
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/Option-analysis">Option-analysis</a></h3>
-      <p>Options analytics pipeline: chain data, Black-Scholes Greeks, ML classification, backtests (2024).</p></div>
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/Stock-analysis">Stock-analysis</a></h3>
-      <p>Early equity-trading experiments: features, ML, PPO reinforcement learning (2024).</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/retrieval-eval-lab">retrieval-eval-lab</a></h3>
+      <p>BM25, dense, hybrid and hybrid + reranker over 44 public 10-K filings and 147 questions, on a pre-registered,
+      hash-frozen holdout scored once. Hybrid wins; the reranker&rsquo;s dev gain did not replicate. 18 tests in CI.</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/dispatch-desk">dispatch-desk</a></h3>
+      <p>Read-only dispatch assistant for a trucking office on fictional data: day plan, GPS tracking, detention,
+      trailer pools, fleet-wide truck-to-return-load matching, and a score on its own suggestions. 33 tests in CI. <a href="https://jarvisss007.github.io/dispatch-desk/">Live ↗</a></p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/agent-verification-lab">agent-verification-lab</a></h3>
+      <p>Four tested components between an LLM&rsquo;s decision and its execution: state guard, idempotent executor,
+      default-deny policy gate, hash-chained event log with replay. 133 tests, open defects listed.</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/signal-audit">signal-audit</a></h3>
+      <p>An agent-governed test of a trading indicator: pre-registration, a reviewer agent that caught a biased
+      yardstick (+1.45% on shuffled prices), a placebo gate, a one-shot holdout on 408 fresh stocks
+      (+0.29% [&minus;0.72, +1.15], not supported) and an append-only trial ledger. The toolkit runs on any OHLCV + signal CSV.</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/risk-gate">risk-gate</a></h3>
+      <p>A risk layer agents cannot bypass: one halt file every agent must read before it writes an entry, keys set and cleared by pre-written rules,
+      refusals recorded and scored, a reviewer agent that passed one rule of four. Includes the SPY stop-rule grid (1993&ndash;2026) that ruled out a 3% stop.</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/scheme-dpr">scheme-dpr</a></h3>
+      <p>Small-business idea to scheme eligibility, a live-formula 5-year model and a bank-ready project report
+      (Karnataka, India). Numbers in code, rules in versioned YAML, Claude for prose only. 118 tests.</p></div>
     <div class="repo"><h3><a href="https://github.com/jarvisss007/backtest-overfitting">backtest-overfitting</a></h3>
       <p>Tools for detecting when a backtest is fooling you: Deflated Sharpe Ratio, Probability of
       Backtest Overfitting (CSCV), minimum backtest length. The honest-evaluation thesis as a reusable library.</p></div>
     <div class="repo"><h3><a href="https://github.com/jarvisss007/strategy-lab">strategy-lab</a></h3>
       <p>The systematic survey engine: 8 strategy families judged by the deflation+PBO gate, a frozen
       pre-registration registry, and a 12-rule paper-trading arena whose forward book commits daily. Home of working paper #3.</p></div>
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/signal-audit">signal-audit</a></h3>
-      <p>An agent-governed test of a trading indicator: pre-registration, a reviewer agent that caught a biased
-      yardstick (+1.45% on shuffled prices), a placebo gate, a one-shot holdout on 408 fresh stocks
-      (+0.29% [&minus;0.72, +1.15], not supported) and an append-only trial ledger. The toolkit runs on any OHLCV + signal CSV.</p></div>
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/risk-gate">risk-gate</a></h3>
-      <p>A risk layer agents cannot bypass: one halt file every writer must read, keys set and cleared by pre-written rules,
-      refusals recorded and scored, a reviewer agent that passed one rule of four. Includes the SPY stop-rule grid (1993&ndash;2026) that ruled out a 3% stop.</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/regime-monte-carlo">regime-monte-carlo</a></h3>
+      <p>From-scratch HMMs (Gaussian &amp; Student-t), GARCH benchmarks, regime-switching Monte Carlo,
+      full tail-risk evaluation toolkit. 23 CI-verified tests. Home of working paper #2.</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/dc-ml-trading">dc-ml-trading</a></h3>
+      <p>Directional-change event engine, walk-forward ML backtester, block-bootstrap inference.
+      Home of working paper #1. MIT licensed, citable (CITATION.cff).</p></div>
     <div class="repo"><h3><a href="https://github.com/jarvisss007/crypto-microstructure">crypto-microstructure</a></h3>
       <p>Live Coinbase order-flow dashboard, self-learning 15-min forecaster, and an honest backtest harness (IC, permutation test, cost-aware). <a href="https://jarvisss007.github.io/crypto-microstructure/forecast.html">Live ↗</a></p></div>
-    <div class="repo"><h3><a href="https://github.com/jarvisss007/live-events-tracker">live-events-tracker</a></h3>
-      <p>No-key world map of earthquakes, the ISS, and flights with a self-learning seismic module (Gutenberg–Richter b-value, rate forecasting). <a href="https://jarvisss007.github.io/live-events-tracker/">Live ↗</a></p></div>
     <div class="repo"><h3><a href="https://github.com/jarvisss007/insider-radar">insider-radar</a></h3>
       <p>SEC EDGAR Form 4 collector + live feed of insider open-market purchases with buy-cluster detection. <a href="https://jarvisss007.github.io/insider-radar/">Live ↗</a></p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/live-events-tracker">live-events-tracker</a></h3>
+      <p>No-key world map of earthquakes, the ISS, and flights with a self-learning seismic module (Gutenberg–Richter b-value, rate forecasting). <a href="https://jarvisss007.github.io/live-events-tracker/">Live ↗</a></p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/Investment-and-portfolio-project">StockTrak post-mortem</a></h3>
+      <p>Turned a simulated $500K into $1.04M in 8 weeks (+109%) — then wrote the CAPM/Carhart regression
+      showing it was beta 7.5, not alpha. Honest evaluation is the brand.</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/Option-analysis">Option-analysis</a></h3>
+      <p>Options analytics pipeline: chain data, Black-Scholes Greeks, ML classification, backtests (2024).</p></div>
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/Stock-analysis">Stock-analysis</a></h3>
+      <p>Early equity-trading experiments: features, ML, PPO reinforcement learning (2024).</p></div>
     <div class="repo"><h3><a href="https://github.com/jarvisss007/jarvisss007.github.io">this site</a></h3>
       <p>Vanilla HTML/CSS/JS, no frameworks; the regime explorer renders my paper&rsquo;s fitted model.</p></div>
   </div>
@@ -622,13 +692,13 @@
   <h2>Education</h2>
   <div class="grid2">
     <div class="card">
-      <h3>Master&rsquo;s in Finance — University of California, Riverside</h3>
+      <h3>Master of Finance — University of California, Riverside</h3>
       <div class="meta">Sep 2023 – Dec 2024</div>
       <p>Financial econometrics, quantitative finance, options &amp; futures, fixed-income securities,
       portfolio theory, risk management.</p>
     </div>
     <div class="card">
-      <h3>B.E., Biomedical Engineering — B.M.S. College of Engineering</h3>
+      <h3>B.E., Medical Electronics — B.M.S. College of Engineering</h3>
       <div class="meta">Sep 2018 – Aug 2022 · Bangalore, India · CGPA 8.08/10</div>
       <p>Applied mathematics, programming, signal processing; Operations Research elective (93/100)
       sparked the turn toward quantitative methods.</p>
@@ -638,13 +708,8 @@
 
 <section id="skills" class="rv">
   <h2>Skills &amp; Certifications</h2>
-  <div class="skillrow"><b>Quantitative research</b>
-    <div class="tags"><span class="tag">Baum–Welch / HMM (from scratch)</span><span class="tag">GARCH MLE</span>
-    <span class="tag">VaR/ES backtesting</span><span class="tag">Kupiec · Christoffersen · Berkowitz</span>
-    <span class="tag">Diebold–Mariano</span><span class="tag">Model Confidence Sets</span>
-    <span class="tag">block bootstrap</span><span class="tag">walk-forward evaluation</span></div></div>
   <div class="skillrow"><b>AI engineering</b>
-    <div class="tags"><span class="tag">LLM agent systems (Anthropic API / Claude)</span><span class="tag">agentic workflow design</span>
+    <div class="tags"><span class="tag">LLM agent systems (Anthropic API / Claude)</span><span class="tag">retrieval evaluation (BM25 · dense · hybrid · reranking)</span><span class="tag">MCP servers</span><span class="tag">human-in-the-loop agent design</span>
     <span class="tag">scheduled autonomous pipelines (launchd, GitHub Actions)</span><span class="tag">self-scoring / eval harnesses</span>
     <span class="tag">provenance &amp; input-integrity tooling</span><span class="tag">forecast calibration (Brier decomposition)</span></div></div>
   <div class="skillrow"><b>Programming &amp; data</b>
@@ -655,6 +720,11 @@
     <div class="tags"><span class="tag">budgeting &amp; forecasting</span><span class="tag">variance analysis</span>
     <span class="tag">KPI dashboards</span><span class="tag">lender &amp; covenant reporting</span>
     <span class="tag">DSCR analysis</span></div></div>
+  <div class="skillrow"><b>Quantitative research</b>
+    <div class="tags"><span class="tag">Baum–Welch / HMM (from scratch)</span><span class="tag">GARCH MLE</span>
+    <span class="tag">VaR/ES backtesting</span><span class="tag">Kupiec · Christoffersen · Berkowitz</span>
+    <span class="tag">Diebold–Mariano</span><span class="tag">Model Confidence Sets</span>
+    <span class="tag">block bootstrap</span><span class="tag">walk-forward evaluation</span></div></div>
   <div class="skillrow"><b>Tools &amp; certifications</b>
     <div class="tags"><span class="tag">Capital IQ</span><span class="tag">Bloomberg Terminal</span>
     <span class="tag">Akuna Capital Options 101</span></div></div>
@@ -760,7 +830,7 @@
   document.querySelectorAll('section.rv > *').forEach(el=>el.classList.add('reveal'));
   const io = new IntersectionObserver(es=>es.forEach(e=>{
     if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-  }),{threshold:.12});
+  }),{threshold:0,rootMargin:'0px 0px -10% 0px'});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
   // count-up stats
