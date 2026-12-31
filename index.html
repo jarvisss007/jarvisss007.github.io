@@ -138,9 +138,9 @@
     <a href="mailto:apati077@ucr.edu">apati077@ucr.edu</a>
   </div>
   <div class="stats" id="stats">
-    <div class="stat"><div class="n" data-n="297">0</div><div class="l">tests run in CI across 9 public repos</div></div>
+    <div class="stat"><div class="n" data-n="309">0</div><div class="l">tests run in CI across 10 public repos</div></div>
     <div class="stat"><div class="n" data-n="147">0</div><div class="l">retrieval questions over 44 10-K filings, holdout scored once</div></div>
-    <div class="stat"><div class="n" data-n="5">0</div><div class="l">live demos, no login</div></div>
+    <div class="stat"><div class="n" data-n="6">0</div><div class="l">live demos, no login</div></div>
     <div class="stat"><div class="n" data-n="3">0</div><div class="l">working papers, reproducible</div></div>
   </div>
   <div style="color:var(--muted);font:12px/1.5 var(--mono);margin-top:8px">counted from the public repositories · as of 2026-12-29</div>
@@ -205,6 +205,26 @@
   written down next to it. The rule I build to: the model proposes, something deterministic decides, and a
   claim is scored against a baseline before anyone acts on it.</p>
   <div class="grid2">
+    <div class="card" style="grid-column:1/-1">
+      <h3>What does it cost to have the answer in the context? A benchmark on a public help center <a href="https://github.com/jarvisss007/motive-helpcenter-retrieval">&rarr; motive-helpcenter-retrieval</a></h3>
+      <div class="meta">1,359 public help articles · 4,981 passages · 194 questions · rules committed before the questions were written · all local, no paid API</div>
+      <p>An internal assistant that answers product questions from help articles pays for every passage it sends
+      to the model. This study asks which search method finds the passage with the answer, and how many passages
+      have to be sent to have it there 9 times in 10. It runs on Motive&rsquo;s public help center and is an
+      independent study, not affiliated with Motive.</p>
+      <div class="finding"><b>Result:</b> over all 194 questions the reranker has the answer in its top 5 passages
+      91% of the time, where hybrid search needs its top 10: about half the context tokens per question, at the
+      price of seconds instead of milliseconds on a laptop CPU. None of the three planned significance tests
+      cleared the bar on the 96 held-out questions, so the report calls the gains <b>promising, not proven</b>.</div>
+      <p class="note">Built into a tool: a small web app that shows the passages, tokens and cost for a typed
+      question, a SQLite log that sums cost per method, and an n8n workflow that searches again with fewer
+      passages when the context is over a token budget. Limits, stated in the repo: the questions were written
+      by a model, each has one right article, and this measures retrieval only, not answer quality.</p>
+      <div class="badges">
+        <img src="https://github.com/jarvisss007/motive-helpcenter-retrieval/actions/workflows/tests.yml/badge.svg" alt="CI status">
+        <span class="plink"><a href="https://jarvisss007.github.io/motive-helpcenter-retrieval/">live demo &#8599;</a> &middot; <a href="https://github.com/jarvisss007/motive-helpcenter-retrieval">code &amp; results</a> &middot; <a href="https://github.com/jarvisss007/motive-helpcenter-retrieval/blob/main/PREREGISTRATION.md">the pre-registration</a> &middot; 12 tests</span>
+      </div>
+    </div>
     <div class="card" style="grid-column:1/-1">
       <h3>Which retriever should ship? A pre-registered retrieval benchmark <a href="https://github.com/jarvisss007/retrieval-eval-lab">&rarr; retrieval-eval-lab</a></h3>
       <div class="meta">44 public 10-K filings · 147 questions with verbatim gold spans · BM25, dense, hybrid, hybrid + cross-encoder reranker · all local, no paid API</div>
@@ -610,6 +630,10 @@
   <h2>Projects &amp; Code</h2>
   <p class="sub">Everything public, at <a href="https://github.com/jarvisss007">github.com/jarvisss007</a>.</p>
   <div class="grid3">
+    <div class="repo"><h3><a href="https://github.com/jarvisss007/motive-helpcenter-retrieval">motive-helpcenter-retrieval</a></h3>
+      <p>Four retrievers on 1,359 public help articles and 194 questions, pre-registered, holdout scored once.
+      The reranker halves the context needed; the planned tests did not clear the bar. Web app, cost log and
+      n8n workflow. 12 tests in CI.</p></div>
     <div class="repo"><h3><a href="https://github.com/jarvisss007/retrieval-eval-lab">retrieval-eval-lab</a></h3>
       <p>BM25, dense, hybrid and hybrid + reranker over 44 public 10-K filings and 147 questions, on a pre-registered,
       hash-frozen holdout scored once. Hybrid wins; the reranker&rsquo;s dev gain did not replicate. 18 tests in CI.</p></div>
